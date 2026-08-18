@@ -1,1 +1,1 @@
-# iniciando minha loja online, testa da aula  
+# iniciando minha loja online, teste da aula  
